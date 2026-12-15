@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DC5-FourWiseFourierBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "617b6ba326ecabc825a9a7b1789c5381efed47de4fad87a295f8c6d9e4470235",
+      "source": {
+        "revision": "ccf2b66e7220ecb2d56ef1931b42f715c4f39f35",
+        "path": "README.md",
+        "sha256": "1a6f597961488493db18ee65e0ca9fcb6b3957e8429e999c5bee47e01e439ab7",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 3, Lemma 3.1, pages 4 and 5",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a four-wise union downset of size $m$ on $n\\ge1$ points, the minimum degree is at most $m(1-\\sqrt{m/2^{n-1}})/2$.",
+          "title": "A Fourier bound for the minimum degree of a four-wise union family",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "对 $n\\ge1$ 点上的四重并集下闭族，若族大小为 $m$，其最小度至多为 $m(1-\\sqrt{m/2^{n-1}})/2$。",
+          "title": "四重并集族最小度的傅里叶上界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
