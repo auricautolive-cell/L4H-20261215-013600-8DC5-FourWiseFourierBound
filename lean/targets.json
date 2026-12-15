@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "617b6ba326ecabc825a9a7b1789c5381efed47de4fad87a295f8c6d9e4470235",
-      "source": {
-        "revision": "ccf2b66e7220ecb2d56ef1931b42f715c4f39f35",
-        "path": "README.md",
-        "sha256": "1a6f597961488493db18ee65e0ca9fcb6b3957e8429e999c5bee47e01e439ab7",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 3, Lemma 3.1, pages 4 and 5",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "For a four-wise union downset of size $m$ on $n\\ge1$ points, the minimum degree is at most $m(1-\\sqrt{m/2^{n-1}})/2$.",
@@ -36,7 +23,44 @@
           "title": "四重并集族最小度的傅里叶上界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The right side is real-valued, so the degree is cast to the reals. The local proof uses signed Walsh moments, Parseval and the coefficient bound.",
+        "correspondence": {
+          "conclusion": "The right side is real-valued, so the degree is cast to the reals. The local proof uses signed Walsh moments, Parseval and the coefficient bound.",
+          "correspondence": "The right side is real-valued, so the degree is cast to the reals. The local proof uses signed Walsh moments, Parseval and the coefficient bound.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "The right side is real-valued, so the degree is cast to the reals. The local proof uses signed Walsh moments, Parseval and the coefficient bound.",
+          "reviewer": "site-review--V7EJnECf4fDngI9LqS6stSe3HjRJfZxUnSh3tJmYC8",
+          "scope": "Section 3, Lemma 3.1, pages 4 and 5",
+          "source_statement": "The right side is real-valued, so the degree is cast to the reals. The local proof uses signed Walsh moments, Parseval and the coefficient bound."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "50b222850a1794134bb28cf316bf9dec15e1a011c9f0e7a1d4b04ced3363321a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d9a197aee858b9ae37cde41d79f8dec749f79adfb35b6453eb62e5565c7a0736"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-ccf2b66e7220ecb2d56ef1931b42f715c4f39f35",
+        "reviewer": "site-review--V7EJnECf4fDngI9LqS6stSe3HjRJfZxUnSh3tJmYC8",
+        "source_sha256": "1a6f597961488493db18ee65e0ca9fcb6b3957e8429e999c5bee47e01e439ab7",
+        "target_digest": "617b6ba326ecabc825a9a7b1789c5381efed47de4fad87a295f8c6d9e4470235"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 3, Lemma 3.1, pages 4 and 5",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "ccf2b66e7220ecb2d56ef1931b42f715c4f39f35",
+        "sha256": "1a6f597961488493db18ee65e0ca9fcb6b3957e8429e999c5bee47e01e439ab7"
+      },
+      "state": "ready",
+      "target_digest": "617b6ba326ecabc825a9a7b1789c5381efed47de4fad87a295f8c6d9e4470235"
     }
   }
 }
