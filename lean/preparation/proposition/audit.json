@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At one point the downset containing just the empty set has a zero right side and all degrees zero.",
+      "clause": "source-result",
+      "conclusion": "The right side is half the family size times one minus the square root of the family size divided by two to the power n minus one.",
+      "definitions": "A complex is a downset in this paper. Degree counts family members containing the vertex.",
+      "dependencies": "Mathlib real square root and casts express the original real inequality, and finite membership filters count degrees.",
+      "hypotheses": "Four-wise union appears as a deficit of one for a tuple of length four. Downward closure is explicit.",
+      "nonvacuity": "The four-wise singleton family on five points is a nonempty witness for the hypotheses and has positive minimum degree.",
+      "quantifiers": "Every positive-dimensional finite ground set and every four-wise union downset is included.",
+      "scope_and_credit": "This target matches Lemma three dot one on pages four and five, with no hypothesis of covering the ground set.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d9a197aee858b9ae37cde41d79f8dec749f79adfb35b6453eb62e5565c7a0736",
+  "repository": "lean4human/L4H-20261215-013600-8DC5-FourWiseFourierBound",
+  "reviewer_operation": "site-review--V7EJnECf4fDngI9LqS6stSe3HjRJfZxUnSh3tJmYC8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 3, Lemma 3.1, pages 4 and 5 against the frozen source and its definitions. The square root contains the entire ratio in both languages and the Lean file.",
+  "source_digest": "1a6f597961488493db18ee65e0ca9fcb6b3957e8429e999c5bee47e01e439ab7",
+  "target_id": "proposition"
+}
